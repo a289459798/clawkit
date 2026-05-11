@@ -11,6 +11,7 @@ ClawKit 是面向 [OpenClaw](https://docs.openclaw.ai) 的 **macOS 桌面客户�
 | 源码 | `clawx`（单独仓库） |
 | 运行时依赖 | 本机已安装并可通过 Gateway 访问的 OpenClaw |
 | 官方安装说明 | <https://docs.openclaw.ai/install> |
+| 更新日志 | [CHANGELOG.md](CHANGELOG.md) · [English](CHANGELOG.en.md) |
 
 ## 下载
 
@@ -19,7 +20,7 @@ ClawKit 是面向 [OpenClaw](https://docs.openclaw.ai) 的 **macOS 桌面客户�
 | Apple Silicon (arm64) | `ClawKit_0.1.2_aarch64.dmg` |
 | Intel (x86_64) | `ClawKit_0.1.2_x64.dmg` |
 
-版本号与 **clawx** 中 `src-tauri/tauri.conf.json` 的 `version` 字段保持一致；若仅持有本仓库构建产物，以文件名中的版本为准。
+版本号与 **clawx** 中 `src-tauri/tauri.conf.json` 的 `version` 字段保持一致；若仅持有本仓库构建产物，以文件名中的版本为准。**版本与变更说明**见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 功能概览
 
@@ -34,30 +35,6 @@ ClawKit 是面向 [OpenClaw](https://docs.openclaw.ai) 的 **macOS 桌面客户�
 - **更新**：检测 OpenClaw CLI 新版本并在客户端内提供更新入口。
 - **附属 UI**：可选桌面伴侣窗口等轻量可视化，用于展示当前会话状态。
 
-## 截图
-
-共 **16** 张 PNG，路径相对于仓库根目录为 `assets/screenshots/article/<文件名>`。请将该目录与 README 一并提交或检出，远程主页与本地预览才能加载图片。
-
-**文件列表：**
-
-```
-assets/screenshots/article/01-install-detect.png
-assets/screenshots/article/02-openclaw-multi-switch.png
-assets/screenshots/article/03-clawkit-workspace.png
-assets/screenshots/article/04-tools-flood.png
-assets/screenshots/article/05-tools-collapsed.png
-assets/screenshots/article/06-focus-mode.png
-assets/screenshots/article/07-create-agent.png
-assets/screenshots/article/08-edit-agent-md.png
-assets/screenshots/article/09-model-config.png
-assets/screenshots/article/10-oauth.png
-assets/screenshots/article/11-wechat-channel.png
-assets/screenshots/article/12-usage-global.png
-assets/screenshots/article/13-usage-session.png
-assets/screenshots/article/14-cron.png
-assets/screenshots/article/15-openclaw-update.png
-assets/screenshots/article/16-community-pet.png
-```
 
 | # | 文件 | 说明 |
 |---|------|------|
@@ -137,13 +114,4 @@ assets/screenshots/article/16-community-pet.png
 
 ## 仓库范围与安全
 
-- **分发物**：此处 Issue/PR 仅适用于安装包与文档；**应用行为与源码** 请在 **clawx** 提交。
 - **获取渠道**：请从本项目 Releases 或你信任的构建来源获取 `.dmg`，勿执行来源不明的同名程序。
-
-## 维护文档配图
-
-替换 `assets/screenshots/article/` 中同名 PNG 即可。若需将多张图拼接为单张素材，可使用仓库内脚本（需 [uv](https://github.com/astral-sh/uv) 与 Pillow）：
-
-```bash
-uv run --with pillow scripts/stitch_screenshots.py --raw assets/screenshots/article --max-width 880
-```

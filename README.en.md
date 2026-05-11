@@ -11,6 +11,7 @@ This repository **publishes signed disk images (`.dmg`) only** and **does not co
 | Source | `clawx` (separate repo) |
 | Runtime | Local OpenClaw with a reachable Gateway |
 | OpenClaw setup | <https://docs.openclaw.ai/install> |
+| Changelog | [CHANGELOG.en.md](CHANGELOG.en.md) · [简体中文](CHANGELOG.md) |
 
 ## Downloads
 
@@ -19,7 +20,7 @@ This repository **publishes signed disk images (`.dmg`) only** and **does not co
 | Apple Silicon (arm64) | `ClawKit_0.1.2_aarch64.dmg` |
 | Intel (x86_64) | `ClawKit_0.1.2_x64.dmg` |
 
-The build version matches the `version` field in clawx `src-tauri/tauri.conf.json`. If you only have artifacts from this repo, treat the filename as authoritative.
+The build version matches the `version` field in clawx `src-tauri/tauri.conf.json`. If you only have artifacts from this repo, treat the filename as authoritative. **Release notes:** [CHANGELOG.en.md](CHANGELOG.en.md).
 
 ## Capabilities
 
@@ -33,31 +34,6 @@ The build version matches the `version` field in clawx `src-tauri/tauri.conf.jso
 - **Scheduling**: Desktop UI for OpenClaw cron jobs (create, edit, execute, remove).
 - **Updates**: Detect newer OpenClaw CLI releases and surface upgrade actions in-app.
 - **Ancillary UI**: Optional lightweight companion surfaces (e.g., conversation state indicators).
-
-## Screenshots
-
-There are **16** PNG files under `assets/screenshots/article/<filename>` (paths relative to the repo root). Commit or check out this directory together with the README so GitHub and local previews can resolve the images.
-
-**File list:**
-
-```
-assets/screenshots/article/01-install-detect.png
-assets/screenshots/article/02-openclaw-multi-switch.png
-assets/screenshots/article/03-clawkit-workspace.png
-assets/screenshots/article/04-tools-flood.png
-assets/screenshots/article/05-tools-collapsed.png
-assets/screenshots/article/06-focus-mode.png
-assets/screenshots/article/07-create-agent.png
-assets/screenshots/article/08-edit-agent-md.png
-assets/screenshots/article/09-model-config.png
-assets/screenshots/article/10-oauth.png
-assets/screenshots/article/11-wechat-channel.png
-assets/screenshots/article/12-usage-global.png
-assets/screenshots/article/13-usage-session.png
-assets/screenshots/article/14-cron.png
-assets/screenshots/article/15-openclaw-update.png
-assets/screenshots/article/16-community-pet.png
-```
 
 | # | File | Caption |
 |---|------|---------|
@@ -137,13 +113,4 @@ assets/screenshots/article/16-community-pet.png
 
 ## Scope & security
 
-- **Distribution**: Use this repository for release artifacts and packaging docs; route product defects to **clawx**.
 - **Supply chain**: Install only from project Releases or another trusted distributor; avoid unknown binaries that impersonate ClawKit.
-
-## Maintaining screenshots
-
-Replace PNGs under `assets/screenshots/article/` in place. Optional montage helper (requires [uv](https://github.com/astral-sh/uv) + Pillow):
-
-```bash
-uv run --with pillow scripts/stitch_screenshots.py --raw assets/screenshots/article --max-width 880
-```
