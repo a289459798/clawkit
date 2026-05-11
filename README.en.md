@@ -17,8 +17,8 @@ This repository **publishes signed disk images (`.dmg`) only** and **does not co
 
 | Architecture | File |
 | --- | --- |
-| Apple Silicon (arm64) | `ClawKit_0.1.2_aarch64.dmg` |
-| Intel (x86_64) | `ClawKit_0.1.2_x64.dmg` |
+| Apple Silicon (arm64) | `ClawKit_0.1.3_aarch64.dmg` |
+| Intel (x86_64) | `ClawKit_0.1.3_x64.dmg` |
 
 The build version matches the `version` field in clawx `src-tauri/tauri.conf.json`. If you only have artifacts from this repo, treat the filename as authoritative. **Release notes:** [CHANGELOG.en.md](CHANGELOG.en.md).
 

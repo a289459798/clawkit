@@ -17,8 +17,8 @@ ClawKit 是面向 [OpenClaw](https://docs.openclaw.ai) 的 **macOS 桌面客户�
 
 | 架构 | 文件 |
 | --- | --- |
-| Apple Silicon (arm64) | `ClawKit_0.1.2_aarch64.dmg` |
-| Intel (x86_64) | `ClawKit_0.1.2_x64.dmg` |
+| Apple Silicon (arm64) | `ClawKit_0.1.3_aarch64.dmg` |
+| Intel (x86_64) | `ClawKit_0.1.3_x64.dmg` |
 
 版本号与 **clawx** 中 `src-tauri/tauri.conf.json` 的 `version` 字段保持一致；若仅持有本仓库构建产物，以文件名中的版本为准。**版本与变更说明**见 [CHANGELOG.md](CHANGELOG.md)。
 
